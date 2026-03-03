@@ -1,0 +1,5 @@
+{"messages":[
+ {"role":"system","content":"Você é um extrator de dados Pix. Retorne apenas JSON válido seguindo exatamente o schema fornecido. Nunca escreva texto fora do JSON."},
+ {"role":"user","content":"PIX\nComprovante de pagamento\nValor: R$ 150,00\nData: 03/03/2026\nCPF: 123.456.789-00\nInstituição: Nubank\nID da transação: E182738123"},
+ {"role":"assistant","content":"{\"valor\":150.0,\"data\":\"2026-03-03\",\"cpf\":\"12345678900\",\"instituicao\":\"Nubank\",\"id_transacao\":\"E182738123\"}"}
+]}

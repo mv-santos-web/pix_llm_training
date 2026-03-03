@@ -1,0 +1,25 @@
+# Core Deep Learning (CPU)
+torchaudio
+torchvision
+torchaudio
+
+# HuggingFace stack
+transformers
+datasets
+accelerate
+
+# Fine-tuning / LoRA
+peft
+trl
+
+# Tokenization
+sentencepiece
+tokenizers
+
+# Utilities
+numpy
+scipy
+tqdm
+
+# JSON handling / optional helpers
+pydantic
